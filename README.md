@@ -131,6 +131,9 @@ The app runs immediately using a bundled demo model. For the MSc experiment, tra
 
 No paid LLM/API key is required, and no composite/artificial risk score is used.
 
+## live demo
+https://youtu.be/RctRAq88gR4
+
 ## Project Developers
 
 NexChain was collaboratively developed by:
